@@ -1,0 +1,18 @@
+{
+  "name": "runway",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "dev:pages": "wrangler pages dev .",
+    "deploy:pages": "wrangler pages deploy ./"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "iconv-lite": "^0.6.3"
+  },
+  "devDependencies": {
+    "wrangler": "^4.100.0"
+  }
+}

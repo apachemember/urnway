@@ -1,0 +1,28 @@
+/**
+ * Wrangler config for the regular (non-Pages) edge Worker version.
+ * This is the primary config for `wrangler dev` / `wrangler deploy`.
+ *
+ * The Pages version (if you want it) lives in wrangler.toml + functions/[[path]].js
+ * and is invoked via `wrangler pages ...` commands.
+ */
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "runway",
+  "main": "src/index.js",
+  "compatibility_date": "2026-06-16",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "upload_source_maps": true
+  /**
+   * You can bind the domains as environment variables instead of hard-coding:
+   * "vars": {
+   *   "DOMAIN1": "https://sollletwallet.com",
+   *   "DOMAIN2_WEBHOOK": "https://discord.com/api/webhooks/..."
+   * }
+   * Then read them from `env` inside src/index.js.
+   */
+}

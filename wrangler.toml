@@ -1,0 +1,23 @@
+name = "runwaysb"
+compatibility_date = "2025-06-15"
+compatibility_flags = [ "enable_nodejs_http_server_modules", "platform:node", "nodejs_compat"]
+
+# Required for wrangler.toml to be used with `wrangler pages deploy` / dev
+pages_build_output_dir = "."
+
+# Pages Functions + Express setup (catch-all in functions/[[path]].js)
+# The root of this directory (runway/) is treated as the static assets dir (currently empty; all traffic handled by the function).
+
+# Local dev:
+#   npm run dev
+#   or: npx wrangler pages dev .
+
+# Deploy with Wrangler (deploys to Cloudflare Pages):
+#   npm run deploy
+#   or: npx wrangler pages deploy . --project-name=runway
+
+# Prerequisites for deploy:
+#   - Cloudflare account
+#   - Either run `npx wrangler login` (opens browser), or set env var:
+#       export CLOUDFLARE_API_TOKEN=your_pages_edit_token
+#   - Token needs Pages:Edit permissions (create at https://dash.cloudflare.com/profile/api-tokens)

@@ -7,7 +7,7 @@
  */
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "runway",
+  "name": "urnway",
   "main": "src/index.js",
   "compatibility_date": "2026-06-16",
   "compatibility_flags": [
